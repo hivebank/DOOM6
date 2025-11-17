@@ -1,0 +1,24 @@
+{
+  "name": "doom6",
+  "version": "1.0.0",
+  "description": "DOOM6 - Next Generation First Person Shooter",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "android": "cap sync android && cap open android"
+  },
+  "keywords": ["fps", "game", "3d", "shooter", "doom"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@capacitor/android": "^5.5.0",
+    "@capacitor/core": "^5.5.0",
+    "@capacitor/cli": "^5.5.0"
+  }
+}
